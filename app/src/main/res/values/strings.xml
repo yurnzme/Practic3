@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Калькулятор СЕС</string>
+    <string name="app_title">Мобільний калькулятор</string>
+    <string name="app_subtitle">Розрахунок прибутку від сонячних електростанцій</string>
+
+    <!-- Headers -->
+    <string name="input_data_header">Вхідні дані</string>
+    <string name="results_header">Результати розрахунку</string>
+
+    <!-- Input fields -->
+    <string name="hint_pc">Середньодобова потужність, Pс (МВт)</string>
+    <string name="hint_ds1">Середньоквадратичне відхилення, σ₁ (МВт)</string>
+    <string name="hint_ds2">Середньоквадратичне відхилення, σ₂ (МВт)</string>
+    <string name="hint_b">Вартість електроенергії, В (грн/кВт·год)</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">РОЗРАХУВАТИ</string>
+    <string name="btn_reset">ОЧИСТИТИ</string>
+
+    <!-- Results -->
+    <string name="results_placeholder">Введіть дані та натисніть кнопку "Розрахувати" для отримання результатів</string>
+
+    <!-- Errors -->
+    <string name="input_error">Помилка: введіть коректні числові значення</string>
+</resources>
